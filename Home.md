@@ -18,4 +18,5 @@
 
 * Providing security for all of the above functions
 
-**2. Decomposition**
+**2. Decomposition** 
+https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Decomposition
