@@ -30,3 +30,22 @@ https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Deco
 * **Stress test** - The product will be used by a large number of people, so you need to check how the product will behave under heavy loads
 
 **4.Test cases**
+
+https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Test-cases
+
+**5.Test cases that are suitable for automated testing:**
+* Money transfer
+
+* Account statement
+
+* Payment for services
+
+* Authorization
+
+* Autopayments
+
+* Checking the main pages of the site
+
+**Since automatic testing is effective for tasks that are often repeated and require high accuracy, I have selected these test cases.**
+
+**6.Bugs**
