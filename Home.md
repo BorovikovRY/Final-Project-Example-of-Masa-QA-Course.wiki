@@ -20,6 +20,7 @@ _(Password: demo; Login: demo; SMS code: 0000)_
 * Providing security for all of the above functions
 
 **2. Decomposition** 
+
 https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Decomposition
 
 **3.The main thing to test is :**
@@ -49,3 +50,5 @@ https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Test
 **Since automatic testing is effective for tasks that are often repeated and require high accuracy, I have selected these test cases.**
 
 **6.Bugs**
+
+https://github.com/BorovikovRY/Final-Project-Example-of-Masa-QA-Course/wiki/Bugs
